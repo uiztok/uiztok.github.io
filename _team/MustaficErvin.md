@@ -19,7 +19,7 @@ projects: "nanotox"
 
 {::options parse_block_html="true" /}
 
-Student at the BSc programme *Physics* (*Faculty of Mathematics and Physics*, *University of Ljubljana*).
+Student at the MSc programme *Physics* (*Faculty of Mathematics and Physics*, *University of Ljubljana*).
 
 {% include person-projects.html %}
 {% include publication-list.html %}
